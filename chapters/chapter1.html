@@ -1,0 +1,303 @@
+<section id="chapter-1" class="chapter chapter--site-selection">
+  <header class="chapter-intro">
+    <div class="chapter-intro__inner">
+        <p class="chapter-kicker">Chapter 1</p>
+        <h2 class="chapter-title">Site Selection</h2>
+
+        <img
+        src="illustration/hcmc.jpg"
+        alt="Ho Chi Minh City streetscape"
+        class="chapter-strip"
+        />
+
+        <p class="chapter-intro__lead">
+        The field began with a mismatch: between what the city appears to provide, and what everyday
+        life may still fail to secure. Site selection was therefore less a technical filter than a way
+        of locating where measured pressure might look different once entered on foot.
+        </p>
+    </div>
+  </header>
+
+
+
+  <section class="selection-section selection-section--maps">
+    <div class="selection-section__inner">
+      <div class="section-heading">
+        <p class="section-heading__label">Measured city</p>
+        <h3 class="section-heading__title">Reading pressure through four citywide lenses</h3>
+        <p class="section-heading__text">
+          Before entering specific neighbourhoods, the city was read through four spatial layers:
+          service accessibility and diversity, service accessibility and population pressure, and two
+          forms of perceived safety mismatch. Together, they did not identify a single “worst” place.
+          They revealed different kinds of liveability stress — uneven service structure, demand-supply
+          imbalance, and areas where urban activity appears to outpace everyday safety support.
+        </p>
+      </div>
+
+      <div class="map-story" data-map-story>
+        <div class="map-story__controls" role="tablist" aria-label="Chapter 1 map views">
+          <button class="map-story__button active" type="button" data-map-target="map-1">
+            Accessibility × Diversity
+          </button>
+          <button class="map-story__button" type="button" data-map-target="map-2">
+            Accessibility × Population
+          </button>
+          <button class="map-story__button" type="button" data-map-target="map-3">
+            PSMI on Population Density
+          </button>
+          <button class="map-story__button" type="button" data-map-target="map-4">
+            PSMI on Night Vitality
+          </button>
+        </div>
+
+        <div class="map-story__panels">
+          <article class="map-panel active" id="map-1" tabindex="0">
+            <div class="map-panel__media">
+              <div class="map-canvas" id="map-view-1"></div>
+              <div class="map-overlay-legend" id="map-legend-1"></div>
+            </div>
+            <div class="map-panel__content">
+              <p class="map-panel__eyebrow">Lens 01</p>
+              <h4 class="map-panel__title">Accessibility × Diversity</h4>
+              <p class="map-panel__text">
+                This layer asks whether services are not only reachable, but varied enough to support
+                everyday life. Some wards appear accessible but functionally narrow, while others contain
+                more diverse provision that remains harder to reach in practice. The issue is therefore
+                not only presence, but the structure of choice.
+              </p>
+              <div class="map-legend">
+                <p class="map-legend__title">How to read</p>
+                <ul>
+                  <li><strong>High–High</strong>: accessible and diverse</li>
+                  <li><strong>High–Low</strong>: accessible but limited in service mix</li>
+                  <li><strong>Low–High</strong>: more diverse but less reachable</li>
+                  <li><strong>Low–Low</strong>: weak access and weak diversity</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="map-panel" id="map-2" tabindex="0">
+            <div class="map-panel__media">
+               <div class="map-canvas" id="map-view-2"></div>
+               <div class="map-overlay-legend" id="map-legend-2"></div>
+            </div>
+            <div class="map-panel__content">
+              <p class="map-panel__eyebrow">Lens 02</p>
+              <h4 class="map-panel__title">Accessibility × Population</h4>
+              <p class="map-panel__text">
+                This layer introduces pressure. A ward may not appear poorly served in absolute terms,
+                yet still experience strain when population density is high. In this reading, service
+                adequacy is relational: not only what exists, but whether it is enough for the number of
+                people who depend on it.
+              </p>
+              <div class="map-legend">
+                <p class="map-legend__title">How to read</p>
+                <ul>
+                  <li><strong>High–Low</strong>: stronger access with lower demand pressure</li>
+                  <li><strong>High–High</strong>: stronger access under heavier demand</li>
+                  <li><strong>Low–Low</strong>: limited access with lower density</li>
+                  <li><strong>Low–High</strong>: limited access under strong population pressure</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="map-panel" id="map-3" tabindex="0">
+            <div class="map-panel__media">
+              <div class="map-canvas" id="map-view-3"></div>
+              <div class="map-overlay-legend" id="map-legend-3"></div>
+            </div>
+            <div class="map-panel__content">
+              <p class="map-panel__eyebrow">Lens 03</p>
+              <h4 class="map-panel__title">PSMI on Population Density</h4>
+              <p class="map-panel__text">
+                Perceived Safety Mismatch Index highlights wards where daily intensity may not be matched
+                by visible safety support. Here, the concern is not crime data alone, but whether dense
+                urban life unfolds under conditions that feel legible, monitored, and navigable enough
+                for ordinary users — especially those with weaker mobility or lower tolerance for risk.
+              </p>
+              <div class="map-legend">
+                <p class="map-legend__title">How to read</p>
+                <ul>
+                  <li><strong>Higher PSMI_Pop</strong>: denser population with weaker perceived safety support</li>
+                  <li><strong>Lower PSMI_Pop</strong>: denser activity more closely matched by support conditions</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="map-panel" id="map-4" tabindex="0">
+            <div class="map-panel__media">
+              <div class="map-canvas" id="map-view-4"></div>
+              <div class="map-overlay-legend" id="map-legend-4"></div>
+            </div>
+            <div class="map-panel__content">
+              <p class="map-panel__eyebrow">Lens 04</p>
+              <h4 class="map-panel__title">PSMI on Night Vitality</h4>
+              <p class="map-panel__text">
+                The night layer shifts the question from daytime provision to after-dark conditions.
+                Wards with stronger evening activity may still offer weak cues of reassurance — limited
+                lighting, thinner surveillance, or environments that become harder to read once formal
+                rhythms fade. What looks lively is not always equally liveable at night.
+              </p>
+              <div class="map-legend">
+                <p class="map-legend__title">How to read</p>
+                <ul>
+                  <li><strong>Higher PSMI_Night</strong>: stronger night activity with weaker perceived safety support</li>
+                  <li><strong>Lower PSMI_Night</strong>: night activity more closely supported by safety conditions</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="map-story__hint">Use the buttons above, or press ← / → to move across the four lenses.</p>
+      </div>
+    </div>
+  </section>
+
+<section class="selection-logic">
+
+  <div class="selection-logic__header">
+    <span class="eyebrow">SITE SELECTION</span>
+    <h2 class="chapter-title selection-logic-title">Selection Logic</h2>
+  </div>
+
+  <div class="selection-logic__grid selection-logic__grid--three">
+
+    <div class="selection-card selection-card--analysis">
+      <h3>DATA ANALYSIS RESULTS</h3>
+      <p>
+        Citywide patterns of uneven access, service mix, demand pressure, and safety mismatch.
+        A first spatial filter for site selection.
+      </p>
+
+      <div class="selection-lookup-map-wrap">
+        <div id="selection-lookup-map" class="selection-lookup-map"></div>
+      </div>
+    </div>
+
+    <div class="selection-card selection-card--other">
+      <h3>OTHER SPATIAL SIGNALS</h3>
+
+      <div class="other-insight">
+        <p class="other-insight__label">Urban Heat</p>
+        <img src="illustration/heat.jpg" alt="Urban heat pattern" class="other-insight__img">
+        <p class="other-insight__text">
+          Added thermal stress to the reading.
+          Helped identify whether vulnerable areas may also face stronger heat exposure.
+        </p>
+      </div>
+
+      <div class="other-insight">
+        <p class="other-insight__label">Walkability</p>
+        <img src="illustration/walkability.jpg" alt="Walkability pattern" class="other-insight__img">
+        <p class="other-insight__text">
+          Added a practical measure of movement quality.
+          Showed where formal accessibility may be weakened by poor walking conditions.
+        </p>
+      </div>
+    </div>
+
+    <div class="selection-card selection-card--photo">
+      <div class="insights-header">
+        <h3>LOCAL INSIGHTS</h3>
+        <img src="illustration/friends.jpg" alt="Local insights">
+      </div>
+
+      <p class="photo-caption">
+        Conversations with local friends helped interpret neighbourhood character, social composition,
+        and everyday routines that remain invisible in citywide datasets.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+  <section class="selection-section selection-section--wards">
+    <div class="selection-section__inner">
+      <div class="section-heading">
+        <p class="section-heading__label">Selected wards</p>
+        <h3 class="section-heading__title">Three entry points into lived liveability</h3>
+        <p class="section-heading__text">
+          Three wards were selected as distinct entry points into equity, lived accessibility,
+          and support beyond formal indicators.
+        </p>
+      </div>
+
+      <div class="selected-wards-story">
+        <div class="selected-wards-story__tabs">
+          <button class="selected-wards-story__tab active" data-ward="Thanh My Tay">Ward A — Thanh My Tay</button>
+          <button class="selected-wards-story__tab" data-ward="Vinh Hoi">Ward B — Vinh Hoi</button>
+          <button class="selected-wards-story__tab" data-ward="Binh Quoi">Ward C — Binh Quoi</button>
+        </div>
+
+        <div class="selected-wards-story__stage">
+          <div id="selected-wards-story-map" class="selected-wards-story__map"></div>
+
+          <article class="selected-wards-story__card is-visible" id="selected-wards-story-card">
+            <p class="selected-wards-story__eyebrow" id="selected-ward-kicker">Ward A</p>
+            <h4 class="selected-wards-story__title" id="selected-ward-title">Thanh My Tay</h4>
+
+            <img
+              id="selected-ward-image"
+              class="selected-wards-story__image"
+              src="illustration/Thanh My Tay.jpg"
+              alt="Thanh My Tay"
+            />
+
+            <div class="selected-wards-story__block">
+              <p class="selected-wards-story__label">Data signal</p>
+              <ul id="selected-ward-signal">
+                <li>Spatial proximity without clear equity.</li>
+                <li>Nearby services, uneven everyday access.</li>
+              </ul>
+            </div>
+
+            <div class="selected-wards-story__block">
+              <p class="selected-wards-story__label">Local insight</p>
+              <ul id="selected-ward-insight">
+                <li>Mixed-income residential setting.</li>
+                <li>Low- and high-income groups in close physical range.</li>
+              </ul>
+            </div>
+
+            <div class="selected-wards-story__block">
+              <p class="selected-wards-story__label">Field focus</p>
+              <ul id="selected-ward-focus">
+                <li>Equity in everyday services.</li>
+                <li>Quality, range, and practical access.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="selection-section selection-section--entry">
+    <div class="selection-section__inner selection-section__inner--entry">
+      <div class="section-heading section-heading--compact">
+        <p class="section-heading__label">Field entry</p>
+        <h3 class="section-heading__title">From selected wards to on-the-ground routes</h3>
+        <p class="section-heading__text">
+          Selection marked where to begin. Each ward was then entered with a different focus — tracing streets, observing spatial conditions, and moving through the everyday routes residents actually use. Walking routes and field notes became a second way of reading the city, grounded not in datasets but in lived movement.
+        </p>
+        <p class="section-heading__text">
+          The next chapter therefore follows these on-the-ground paths: pavements, crossings, service edges, safety cues, and the small negotiations through which everyday urban life quietly operates.
+        </p>
+      </div>
+
+      <div class="field-entry-card">
+        <div class="field-entry-card__line"></div>
+        <p class="field-entry-card__label">Next</p>
+        <h4 class="field-entry-card__title">Chapter 2 — Field Notes</h4>
+        <p class="field-entry-card__text">
+          Movement, safety cues, everyday services, and the material texture of daily life.
+        </p>
+      </div>
+    </div>
+  </section>
+</section>

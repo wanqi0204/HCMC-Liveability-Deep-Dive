@@ -1,0 +1,31 @@
+{
+"type": "FeatureCollection",
+"name": "ward_B_facilities",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "osm_id": "10248457090", "code": 2082, "fclass": "school", "name": "Trung Tam Ngo?i Ng? Qu?c T? M? - Vi?t Nam", "Category": "Education" }, "geometry": { "type": "Point", "coordinates": [ 106.698755799999745, 10.7543812 ] } },
+{ "type": "Feature", "properties": { "osm_id": "2937782096", "code": 2083, "fclass": "kindergarten", "name": null, "Category": "Education" }, "geometry": { "type": "Point", "coordinates": [ 106.692527799999752, 10.7544569 ] } },
+{ "type": "Feature", "properties": { "osm_id": "6388617477", "code": 2084, "fclass": "college", "name": "Trung Tam Ngo?i Ng? Tin H?c Maritime", "Category": "Education" }, "geometry": { "type": "Point", "coordinates": [ 106.693236099999737, 10.7557673 ] } },
+{ "type": "Feature", "properties": { "osm_id": "6388617479", "code": 2084, "fclass": "college", "name": "Trung Tam Ngo?i Ng? Junior", "Category": "Education" }, "geometry": { "type": "Point", "coordinates": [ 106.693148899999755, 10.7559742 ] } },
+{ "type": "Feature", "properties": { "osm_id": "12307254636", "code": 2101, "fclass": "pharmacy", "name": "Pharmacity", "Category": "Healthcare" }, "geometry": { "type": "Point", "coordinates": [ 106.703817599999724, 10.7561669 ] } },
+{ "type": "Feature", "properties": { "osm_id": "5421535423", "code": 2111, "fclass": "clinic", "name": null, "Category": "Healthcare" }, "geometry": { "type": "Point", "coordinates": [ 106.695075999999759, 10.7563217 ] } },
+{ "type": "Feature", "properties": { "osm_id": "9587329638", "code": 2251, "fclass": "sports_centre", "name": "Trung Tam Th? D?c Th? Thao Qu?n 4", "Category": "Community & Recreation Service" }, "geometry": { "type": "Point", "coordinates": [ 106.70105069999974, 10.7566764 ] } },
+{ "type": "Feature", "properties": { "osm_id": "1987338598", "code": 2001, "fclass": "police", "name": "Tr? S? C?ng an Ph??ng 1", "Category": "Safety" }, "geometry": { "type": "Point", "coordinates": [ 106.692795199999765, 10.757601899999985 ] } },
+{ "type": "Feature", "properties": { "osm_id": "6095406886", "code": 2082, "fclass": "school", "name": "Trung Tam Anh V?n H?i Vi?t M? - VUS", "Category": "Education" }, "geometry": { "type": "Point", "coordinates": [ 106.698594999999756, 10.7592636 ] } },
+{ "type": "Feature", "properties": { "osm_id": "166092207", "code": 7202, "fclass": "park", "name": null, "Category": "Green & Open Spaces" }, "geometry": { "type": "Point", "coordinates": [ 106.69107780029816, 10.754660150064032 ] } },
+{ "type": "Feature", "properties": { "osm_id": "166552364", "code": 7202, "fclass": "park", "name": null, "Category": "Green & Open Spaces" }, "geometry": { "type": "Point", "coordinates": [ 106.695169035105039, 10.754606640504614 ] } },
+{ "type": "Feature", "properties": { "osm_id": "188169256", "code": 7202, "fclass": "park", "name": null, "Category": "Green & Open Spaces" }, "geometry": { "type": "Point", "coordinates": [ 106.699303066970003, 10.755943347954922 ] } },
+{ "type": "Feature", "properties": { "osm_id": "188169266", "code": 7202, "fclass": "park", "name": "C?ng viên Ph??ng 5", "Category": "Green & Open Spaces" }, "geometry": { "type": "Point", "coordinates": [ 106.699534257741462, 10.757844878264068 ] } },
+{ "type": "Feature", "properties": { "osm_id": "464373855", "code": 7202, "fclass": "park", "name": null, "Category": "Green & Open Spaces" }, "geometry": { "type": "Point", "coordinates": [ 106.694665645521042, 10.758863485835564 ] } },
+{ "type": "Feature", "properties": { "osm_id": "682199572", "code": 7202, "fclass": "park", "name": null, "Category": "Green & Open Spaces" }, "geometry": { "type": "Point", "coordinates": [ 106.691492300077186, 10.754557500018779 ] } },
+{ "type": "Feature", "properties": { "osm_id": "682250573", "code": 7202, "fclass": "park", "name": null, "Category": "Green & Open Spaces" }, "geometry": { "type": "Point", "coordinates": [ 106.701420416514551, 10.752924303877858 ] } },
+{ "type": "Feature", "properties": { "osm_id": "682412572", "code": 7202, "fclass": "park", "name": "C?ng viên Khánh H?i", "Category": "Green & Open Spaces" }, "geometry": { "type": "Point", "coordinates": [ 106.69782532965651, 10.757757656247245 ] } },
+{ "type": "Feature", "properties": { "osm_id": "682412591", "code": 7202, "fclass": "park", "name": null, "Category": "Green & Open Spaces" }, "geometry": { "type": "Point", "coordinates": [ 106.705703341949288, 10.756302470203428 ] } },
+{ "type": "Feature", "properties": { "osm_id": "808465068", "code": 7202, "fclass": "park", "name": null, "Category": "Green & Open Spaces" }, "geometry": { "type": "Point", "coordinates": [ 106.702120402453602, 10.756167372660222 ] } },
+{ "type": "Feature", "properties": { "osm_id": "808465076", "code": 7202, "fclass": "park", "name": null, "Category": "Green & Open Spaces" }, "geometry": { "type": "Point", "coordinates": [ 106.704097028958358, 10.756470148706896 ] } },
+{ "type": "Feature", "properties": { "osm_id": "808465078", "code": 7202, "fclass": "park", "name": null, "Category": "Green & Open Spaces" }, "geometry": { "type": "Point", "coordinates": [ 106.702170130642358, 10.756514193898841 ] } },
+{ "type": "Feature", "properties": { "osm_id": "808465079", "code": 7202, "fclass": "park", "name": null, "Category": "Green & Open Spaces" }, "geometry": { "type": "Point", "coordinates": [ 106.701642715473938, 10.756628161111779 ] } },
+{ "type": "Feature", "properties": { "osm_id": "808465085", "code": 7202, "fclass": "park", "name": null, "Category": "Green & Open Spaces" }, "geometry": { "type": "Point", "coordinates": [ 106.702781432211225, 10.756471998783244 ] } },
+{ "type": "Feature", "properties": { "osm_id": "1428905036", "code": 7202, "fclass": "park", "name": null, "Category": "Green & Open Spaces" }, "geometry": { "type": "Point", "coordinates": [ 106.696747961328612, 10.756953309182007 ] } }
+]
+}

@@ -1,0 +1,13 @@
+{
+"type": "FeatureCollection",
+"name": "ward_C_facilities",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "osm_id": "8032074679", "code": 2252, "fclass": "pitch", "name": "San Bóng ?á C? Nhan T?o Mini Thành Phát", "Category": "Community & Recreation Service" }, "geometry": { "type": "Point", "coordinates": [ 106.725952999999706, 10.8204766 ] } },
+{ "type": "Feature", "properties": { "osm_id": "3208609061", "code": 2204, "fclass": "park", "name": "C?ng Viên Bình Q??i", "Category": "Green & Open Spaces" }, "geometry": { "type": "Point", "coordinates": [ 106.744717999999693, 10.831063 ] } },
+{ "type": "Feature", "properties": { "osm_id": "1037121078", "code": 7202, "fclass": "park", "name": "C?ng viên Nhà ngh? C?ng ?oàn", "Category": "Green & Open Spaces" }, "geometry": { "type": "Point", "coordinates": [ 106.718198244179163, 10.818444920167176 ] } },
+{ "type": "Feature", "properties": { "osm_id": "1037121093", "code": 7202, "fclass": "park", "name": "C?ng viên b? s?ng Thanh ?a", "Category": "Green & Open Spaces" }, "geometry": { "type": "Point", "coordinates": [ 106.715501530665804, 10.818673849655125 ] } },
+{ "type": "Feature", "properties": { "osm_id": "1037121095", "code": 7202, "fclass": "park", "name": null, "Category": "Green & Open Spaces" }, "geometry": { "type": "Point", "coordinates": [ 106.717968937310658, 10.817241611443945 ] } },
+{ "type": "Feature", "properties": { "osm_id": "1037121097", "code": 7202, "fclass": "park", "name": "C?ng viên Thanh ?a", "Category": "Green & Open Spaces" }, "geometry": { "type": "Point", "coordinates": [ 106.722121690040851, 10.816481614094906 ] } }
+]
+}
